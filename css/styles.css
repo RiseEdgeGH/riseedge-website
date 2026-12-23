@@ -24,9 +24,6 @@
   --ink: #1c2833;
   --muted: #3d4f5f;
   --line: #d5dee6;
-  --placeholder-bg: #fff4e8;
-  --placeholder-ink: #8a3b12;
-  --placeholder-line: #d26a3a;
   --max: 1180px;
   --gutter: 1.25rem;
   --header: 5.5rem;
@@ -370,14 +367,7 @@ p {
   background: var(--gold);
 }
 
-.hero .photo-note,
-.banner .placeholder,
-.hero .placeholder {
-  color: var(--placeholder-ink);
-}
-
-.hero .lede,
-.hero .photo-note {
+.hero .lede {
   color: #fff;
 }
 
@@ -455,34 +445,6 @@ p {
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-}
-
-.caption,
-.photo-note {
-  margin: 0.55rem 0 0;
-  color: var(--muted);
-  font-size: 1rem;
-}
-
-.placeholder {
-  display: inline;
-  padding: 0.08em 0.35em;
-  background: var(--placeholder-bg);
-  color: var(--placeholder-ink);
-  border-bottom: 2px solid var(--placeholder-line);
-  font-weight: 700;
-}
-
-.placeholder-block {
-  margin: 1rem 0;
-  padding: 1rem 1.1rem;
-  background: var(--placeholder-bg);
-  border-left: 5px solid var(--orange);
-  color: var(--placeholder-ink);
-}
-
-.placeholder-block p:last-child {
-  margin-bottom: 0;
 }
 
 .banner {

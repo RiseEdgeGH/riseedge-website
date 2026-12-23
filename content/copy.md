@@ -1,6 +1,6 @@
 # RiseEdge Foundation site copy
 
-Edit the matching labelled section in the HTML page. This file is the map of the public copy. Keep every `[PLACEHOLDER: ...]` visible until the real information is approved.
+Edit the matching labelled section in the HTML page. This file is the map of the public copy.
 
 Do not add programs, statistics, testimonials, team names, phone numbers, charity numbers, prices, or social links that are not approved.
 
@@ -62,7 +62,7 @@ The Website Privacy Policy is adapted from RiseEdge Foundation’s approved Priv
 
 ## Images
 
-Current photographs are RiseEdge-coloured visual placeholders:
+Current photographs are RiseEdge-coloured illustrations:
 
 - `/images/hero-sunrise-chairs.jpg`
 - `/images/who-we-serve-atrium.jpg`
@@ -70,4 +70,4 @@ Current photographs are RiseEdge-coloured visual placeholders:
 - `/images/feature2-angular-centre.jpg`
 - `/images/feature3-event-hall-logo.jpg`
 
-Replace a file, or change the `src` and `alt` on the page. Keep alt text honest: do not describe a placeholder as a photo of a RiseEdge program or participant.
+Replace a file, or change the `src` and `alt` on the page. Keep alt text honest: do not describe an illustration as a photo of a RiseEdge program or participant.

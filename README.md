@@ -22,7 +22,7 @@ privacy/index.html         Privacy Policy
 css/styles.css             Site styles
 js/site.js                 Menu, live forms, and bio panels
 content/copy.md            Map of editable copy
-images/                    Logo and visual placeholders
+images/                    Logo and site visuals
 fonts/                     Self-hosted Montserrat and Source Sans 3
 serve.py                   Local preview server with clean URLs
 CNAME                      Custom domain for GitHub Pages
@@ -50,23 +50,13 @@ Header, footer, and navigation are repeated on every page. If you change a menu 
 
 Keep the official wording for the mission, About blurb, and land acknowledgement unless RiseEdge approves a change.
 
-## How to replace placeholders
-
-Missing information is marked on the page in this exact form:
-
-`[PLACEHOLDER: what is needed]`
-
-To replace one:
-
-1. Search the HTML files for `[PLACEHOLDER:`.
-2. Replace the whole marker, including the brackets, with the approved text.
-3. If the marker sits inside `<span class="placeholder">...</span>`, you can remove that span after the real text is in place.
+## Copy notes
 
 Do not invent programs, statistics, testimonials, team names or bios, phone numbers, charity numbers, prices, or social links.
 
 The only social link on the site is the official Facebook page: [https://www.facebook.com/p/RiseEdge-61582631933441/](https://www.facebook.com/p/RiseEdge-61582631933441/). Instagram, LinkedIn, and TikTok are omitted until official links exist.
 
-The current photographs are RiseEdge-coloured visual placeholders, not photos of RiseEdge programs or participants. When rights-cleared community photos are ready, replace the files in `images/` or update the `src` and `alt` on each page.
+The current photographs are RiseEdge-coloured illustrations. When rights-cleared community photos are ready, replace the files in `images/` or update the `src` and `alt` on each page.
 
 ## Forms (FormSubmit)
 
